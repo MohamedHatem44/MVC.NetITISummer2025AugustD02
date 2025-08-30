@@ -1,0 +1,45 @@
+﻿@{
+}
+
+
+<div class="d-flex justify-content-center">
+    <h1 class="text-success">Create New Employee</h1>
+</div>
+
+<br />
+<br />
+
+<form action="~/Employee/ActualCreate">
+
+    <label for="Id">Employee Id</label>
+    <input type="number" name="Id" placeholder="Employee Id" id="Id" />
+
+    <br />
+    <hr />
+    <br />
+
+    <label for="Name">Employee Name</label>
+    <input type="text" name="Name" placeholder="Employee Name" id="Name" />
+
+    <br />
+    <hr />
+    <br />
+
+    <label for="Age">Employee Age</label>
+    <input type="number" name="Age" placeholder="Employee Age"  id="Age"/>
+
+    <br />
+    <hr />
+    <br />
+
+    <label for="Salary">Employee Salary</label>
+    <input type="number" name="Salary" placeholder="Employee Salary" id="Salary" />
+
+    <br />
+    <hr />
+    <br />
+
+    <input type="submit"  value="Add" class="btn btn-success" />
+    <a href="~/Employee/GetAll" class="btn btn-secondary">Cancel</a>
+
+</form>

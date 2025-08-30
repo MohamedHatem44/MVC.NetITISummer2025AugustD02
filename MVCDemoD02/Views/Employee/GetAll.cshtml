@@ -1,0 +1,36 @@
+﻿@{
+    var employees = ViewBag.AllEmps;
+}
+
+<div class="d-flex justify-content-center">
+    <h1 class="text-success">All Employees</h1>
+</div>
+
+<table class="table text-center">
+    <thead>
+        <tr>
+            <th scope="col">Id</th>
+            <th scope="col">Name</th>
+            <th scope="col">Age</th>
+            <th scope="col">Salary</th>
+            <th scope="col">Actions</th>
+        </tr>
+    </thead>
+    <tbody>
+      @foreach(var emp in employees)
+        {
+            <tr>
+                <th scope="row">@emp.Id</th>
+                <th scope="row">@emp.Name</th>
+                <th scope="row">@emp.Age</th>
+                <th scope="row">@emp.Salary</th>
+                <th scope="row">
+                    <a href="~/Employee/ViewDetails/@emp.Id" class="btn btn-primary">View Details</a>
+                </th>
+            </tr>
+        }
+    </tbody>
+    <tfoot>
+        <a href="~/Employee/Create" class="btn btn-success">Add Employee</a>
+    </tfoot>
+</table>

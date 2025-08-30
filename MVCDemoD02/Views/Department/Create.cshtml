@@ -1,0 +1,29 @@
+﻿@model Department
+
+<div class="d-flex justify-content-center">
+    <h1 class="text-success">Create New Department</h1>
+</div>
+
+<br />
+<br />
+
+<form action="~/Department/ActualCreate">
+
+    <label for="DeptId">Department Id</label>
+    <input type="number" name="DeptId" placeholder="Department Id" id="DeptId" />
+
+    <br />
+    <hr />
+    <br />
+
+    <label for="DeptName">Department Name</label>
+    <input type="text" name="DeptName" placeholder="Department Name" id="DeptName" />
+
+    <br />
+    <hr />
+    <br />
+
+    <input type="submit" value="Add" class="btn btn-success" />
+    <a href="~/Department/GetAll" class="btn btn-secondary">Cancel</a>
+
+</form>

@@ -1,0 +1,22 @@
+﻿@{
+    var employee = ViewBag.Employee;
+    var title = ViewBag.Title;
+}
+
+<div class="d-flex justify-content-center">
+    <h1 class="text-success">Employee Details</h1>
+</div>
+
+<div class="d-flex justify-content-center">
+    <h1 class="text-success">@title</h1>
+</div>
+
+<div class="card" style="width: 18rem;">
+    <div class="card-body">
+        <h5 class="card-title">@employee.Name</h5>
+        <h6 class="card-subtitle mb-2 text-muted">Employee Id: @employee.Id</h6>
+        <h6 class="card-subtitle mb-2 text-muted">Employee Age: @employee.Age</h6>
+        <h6 class="card-subtitle mb-2 text-muted">Employee Salary: @employee.Salary</h6>
+        <a href="~/Employee/GetAll" class="btn btn-primary">Back</a>
+    </div>
+</div>
